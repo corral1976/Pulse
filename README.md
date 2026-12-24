@@ -1,6 +1,7 @@
 # Pulse-Active
 
 [![GitHub release](https://img.shields.io/github/v/release/corral1976/Pulse?cacheSeconds=3600)](https://github.com/corral1976/Pulse/releases)
+[![downloads](https://img.shields.io/github/downloads/corral1976/Pulse/total?style=flat&label=downloads&labelColor=282828&color=3178c6&logo=github&logoColor=fbf1c7)](https://github.com/corral1976/Pulse/releases)
 [![build](https://img.shields.io/github/actions/workflow/status/corral1976/Pulse/ci.yml?style=flat&label=build&labelColor=282828&color=2ea44f&logo=githubactions&logoColor=fbf1c7&logoSize=auto)](https://github.com/corral1976/Pulse/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![stars](https://img.shields.io/github/stars/corral1976/Pulse?style=flat&label=stars&labelColor=282828&color=d79921&logo=starship&logoColor=fbf1c7&logoSize=auto&cache=refresh)](https://github.com/corral1976/Pulse)
